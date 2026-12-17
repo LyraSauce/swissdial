@@ -41,3 +41,41 @@ PER = (substitutions + deletions + insertions) / number of reference symbols, su
 - `fine_tune_xlsr.ipynb`: fine-tuning of the general model
 
 `data/` files are not in git. Clear notebook outputs before committing.
+
+## Kaggle Setup
+
+All experiments requiring SwissDial data or GPU acceleration must be run on Kaggle.
+
+- Keep all datasets and notebooks **Private**.
+- Never upload SwissDial audio or phonetic labels to GitHub.
+- Add the private data and code datasets as notebook inputs.
+- Enable Internet access and select a GPU when required.
+- Configure dataset paths before execution.
+- Run the provided tests before starting full experiments.
+- Download important outputs, as Kaggle sessions do not preserve files after ending.
+- Use committed notebook execution for longer experiments.
+
+See the accompanying Kaggle guide for detailed setup instructions and troubleshooting.
+
+## Part 0: Kaggle Account (one-time setup)
+
+1. Create an account at [kaggle.com](https://www.kaggle.com/).
+2. Go to **Profile picture → Settings → Phone Verification**. Verification is required for GPU and Internet access in notebooks.
+3. Check your available GPU quota in Settings (approximately 30 hours per week).
+4. Obtain SwissDial **version 1.0** from ETH using the request form on the SwissDial website. This version matches the provided labels.
+5. Download the labels and test split files from the SWITCHdrive link provided in the project brief (password shared during kick-off):
+   - `filtered_ch_de_transcribed_phonetic_v1.json`
+   - `test_ids_fixed.txt`
+   - `test_split_meta_fixed.json`
+6. Create a private Kaggle dataset:
+   - Go to **Datasets → + New Dataset**.
+   - Upload the `data` folder (containing `ag/`, `be/`, etc.) and the three files above.
+   - Set the title to `swissdial-private`.
+   - Set visibility to **Private** and click **Create**.
+
+## Part 2: Code on Kaggle (whenever code changes)
+
+1. On GitHub, select **Code → Download ZIP** to download the repository.
+2. In Kaggle, go to **Datasets → + New Dataset**.
+3. Upload the repository ZIP and set visibility to **Private**.
+4. For subsequent code updates, open the dataset page, select **+ New Version**, remove the previous files, and upload the updated ZIP.
