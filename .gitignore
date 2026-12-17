@@ -1,0 +1,22 @@
+# Data must never be committed (course rule): labels, audio, test ids, predictions with references
+data/
+*.wav
+*.flac
+*.json.gz
+outputs/
+runs/
+checkpoints/
+predictions*.tsv
+__pycache__/
+.ipynb_checkpoints/
+# result archives and model weights (zips contain predictions with labels)
+*.zip
+*.safetensors
+*.bin
+val_predictions.tsv
+predictions.tsv
+# the course data files by name (labels, test split, SwissDial transcripts)
+filtered_ch_de_transcribed_phonetic*.json
+test_ids*.txt
+test_split_meta*.json
+sentences_ch_de_*.json
