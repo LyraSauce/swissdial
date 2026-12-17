@@ -1,5 +1,12 @@
 # Project 2: Audio-to-Phoneme Recognition for Swiss German Dialects
 
+## Installation
+
+Install the required dependencies before running the project:
+
+```bash
+pip install -r requirements.txt
+
 ## Overview
 
 This project explores automatic phoneme recognition in Swiss German dialects using wav2vec-based models. Using the SwissDial dataset, we compare a pre-trained baseline, a fine-tuned baseline, and an adapted general speech model.
