@@ -40,4 +40,4 @@ PER = (substitutions + deletions + insertions) / number of reference symbols, su
 - `fine_tune_baseline.ipynb`: fine-tuning of the baseline
 - `fine_tune_xlsr.ipynb`: fine-tuning of the general model
 
-`data/` and `outputs_private/` are not in git. Clear notebook outputs before committing.
+`data/` files are not in git. Clear notebook outputs before committing.
